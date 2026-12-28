@@ -6,7 +6,7 @@
 
 ### Founder at Feynix AI | GPU Inference & Systems Engineer
 
-**Making AI models run fast, cheap and private on GPUs, and getting ready for a post-quantum world.**
+**Making AI models run fast, cheap and private on GPUs, building [Veto](https://github.com/ArunSiddardha/veto-ai) to keep AI agents safe, and getting ready for a post-quantum world.**
 
 <p>
   <img src="assets/badge-feynix.png" height="28" alt="Founder, Feynix AI">
