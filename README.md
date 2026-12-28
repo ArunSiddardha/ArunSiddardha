@@ -11,6 +11,7 @@
 <p>
   <img src="assets/badge-feynix.png" height="28" alt="Founder, Feynix AI">
   <img src="assets/badge-socc.png" height="28" alt="PerfMon, ACM SoCC 2025">
+  <a href="https://github.com/ArunSiddardha/veto-ai"><img src="assets/badge-veto.png" height="28" alt="Veto, AI agent safety"></a>
   <a href="https://github.com/ArunSiddardha/notch"><img src="assets/badge-notch.png" height="28" alt="Notch, open source"></a>
   <a href="https://github.com/ArunSiddardha/pqc-probe"><img src="assets/badge-pqc.png" height="28" alt="pqc-probe, post-quantum"></a>
   <a href="https://blindspot-deck.vercel.app"><img src="assets/badge-blindspot.png" height="28" alt="Blindspot Impulse buildathon demo"></a>
@@ -24,6 +25,7 @@ I work on the layer under the model. Before Feynix I worked on LLM inference at 
 
 - **Fast, cheap LLM serving:** getting more users out of every GPU, from one L40S to fleets of Blackwell GPUs.
 - **Confidential AI:** running LLMs inside hardware enclaves, so prompts and weights stay private even from the cloud.
+- **AI agent safety:** small models that check what an agent is about to do, before it does it.
 - **Physics on GPUs:** a side interest; at a buildathon I helped build a GPU-native crash solver that makes simulation data in seconds, not hours.
 - **On the side:** exploring quantum computing and contributing to open source.
 - **Quantum:** quantum computing is a big interest of mine, and so is what it breaks first: today's encryption. I scanned about 5,000 companies for post-quantum TLS readiness.
@@ -56,6 +58,13 @@ I work on the layer under the model. Before Feynix I worked on LLM inference at 
 ---
 
 ## 🛠️ Open Source
+
+### 🚦 [Veto](https://github.com/ArunSiddardha/veto-ai) - Checks What Your AI Agent Is About to Do
+
+- A small 68M model that looks at each command, file edit and tool call before it runs, then lets it through, asks you or blocks it.
+- Runs on your own computer without a GPU, and learns how you work.
+- Did better than five other small open safety models on four public tests of AI agent attacks. [Every result](https://github.com/ArunSiddardha/veto-ai#full-results) is on the page, including the weak ones.
+- Works with Claude Code. Apache-2.0. [Model on Hugging Face](https://huggingface.co/ArunSIddu/veto-68m).
 
 ### 🟣 [Notch](https://github.com/ArunSiddardha/notch) - An AI That Lives in Your Mac's Notch
 
