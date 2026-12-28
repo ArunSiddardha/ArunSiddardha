@@ -94,7 +94,7 @@ I work on the layer under the model. Before Feynix I worked on LLM inference at 
 ## 📫 Reach Me
 
 <p>
-  <a href="https://www.linkedin.com/in/arunsiddardha"><img src="assets/badge-linkedin.png" height="28" alt="LinkedIn: arunsiddardha"></a>
+  <a href="https://www.linkedin.com/in/arun-siddardha/"><img src="assets/badge-linkedin.png" height="28" alt="LinkedIn: arun-siddardha"></a>
   <a href="mailto:admin@feynixai.com"><img src="assets/badge-work.png" height="28" alt="Work email: admin@feynixai.com"></a>
   <a href="mailto:arunsiddardha19@gmail.com"><img src="assets/badge-personal.png" height="28" alt="Personal email: arunsiddardha19@gmail.com"></a>
 </p>
